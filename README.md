@@ -1,1 +1,12 @@
-# telegram-product-alerts
+
+{
+  "name": "telegram-product-alerts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
